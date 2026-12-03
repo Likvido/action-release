@@ -129,7 +129,7 @@ runs:
 
     # GitOps deploy
     - name: Push Deployment Update
-      uses: likvido/action-deployment-pusher@v2.7
+      uses: likvido/action-deployment-pusher@v2.8
       with:
         repo-url: ${{ inputs.gitops-repo-url }}
         environment: ${{ inputs.environment }}
